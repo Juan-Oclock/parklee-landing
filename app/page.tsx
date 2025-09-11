@@ -116,10 +116,10 @@ export default function Home() {
                 <Navigation className="w-6 h-6 text-parklee-green" />
               </div>
               <h3 className="text-xl font-semibold text-white mb-3">
-                Smart Navigation
+                Turn-by-Turn Navigation
               </h3>
               <p className="text-zinc-400 leading-relaxed">
-                Walking or driving directions with live route display.
+                Real-time location updates guide you back to your parked car.
               </p>
             </div>
 
